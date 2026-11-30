@@ -57,7 +57,7 @@
     "id": 7,
     "name": "건라인",
     "category": "게임",
-    "description": "달리며 자동으로 쏜다. 1,500m 끝의 보스까지 점프와 지형으로 살아남는 런앤건",
+    "description": "직접 겨누고 쏘며 고철 군단의 진지를 뚫는 도트 횡스크롤 런앤건. 사막 마을에서 눈 덮인 요새까지 미션 12개, 작전 끝마다 거대 보스가 기다린다",
     "icon": "gunline.png",
     "appStore": "",
     "playStore": "https://play.google.com/store/apps/details?id=com.damso.gunline"
