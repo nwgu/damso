@@ -64,9 +64,9 @@
   },
   {
     "id": 8,
-    "name": "집지키기",
+    "name": "꼬마 원정대 키우기",
     "category": "게임",
-    "description": "밤마다 언데드가 길로 내려온다. 길가에 구조물을 세워 오두막을 지키는 타워 디펜스",
+    "description": "자고 일어나면 쑥 커 있는 꼬마 궁수. 장비와 동료를 모으며 8개 월드의 보스를 넘는 방치형 RPG",
     "icon": "homekeep.png",
     "appStore": "",
     "playStore": "https://play.google.com/store/apps/details?id=com.damso.homekeep"
