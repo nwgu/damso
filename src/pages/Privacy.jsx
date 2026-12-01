@@ -30,7 +30,7 @@ function Privacy() {
                 {lang === 'ko' ? <PrivacyKo /> : <PrivacyEn />}
 
                 <div className="mt-8 text-sm text-zinc-400">
-                    <p>{lang === 'ko' ? '시행일자: 2026년 11월 30일' : 'Effective Date: November 30, 2026'}</p>
+                    <p>{lang === 'ko' ? '시행일자: 2026년 12월 1일' : 'Effective Date: December 1, 2026'}</p>
                 </div>
             </div>
         </Layout>
@@ -107,19 +107,20 @@ function PrivacyKo() {
                         이 앱은 만 13세 미만 아동을 대상으로 하지 않으며, 광고 수위는 청소년 등급 이하로 제한됩니다.
                     </li>
                     <li>
-                        <span className="font-medium text-zinc-900">집지키기(HomeKeep):</span>
+                        <span className="font-medium text-zinc-900">꼬마 원정대 키우기(HomeKeep):</span>
                         회원가입·로그인이 없으며 이름, 이메일, 전화번호 등 개인을 직접 식별하는 정보를 수집하지 않습니다.
-                        게임 기록(최고 도달한 밤, 클리어 횟수와 최단 기록, 보유 재화, 강화 상태, 해금 목록, 설정)은 사용자 기기 내부에만 저장되고 앱 삭제 시 함께 삭제되며 회사 서버로 전송되지 않습니다.
-                        ※ 이 앱은 Google AdMob 을 통해 보상형 광고(오두막이 무너진 뒤 이어하기)를 제공하며, 이 과정에서 Google 및 광고 파트너가 광고 식별자(AAID), IP 주소에 기반한 대략적인 위치,
-                        광고 노출·클릭 등 앱 상호작용 정보를 수집·이용할 수 있습니다. 이용 목적은 광고 게재, 광고 실적 측정, 부정 이용 방지이며 모든 전송은 암호화된 연결(HTTPS)로 이루어집니다.
+                        게임 기록(스테이지 진행, 보유 금화·보석·열쇠, 장비·동료·스킬·성장 상태, 출석·임무·우편 기록, 저금통 잔액, 성장 패스 수령 기록, 광고 버프 남은 시간, 설정)과 구매 기록은 암호화되어 사용자 기기 내부에만 저장되고 앱 삭제 시 함께 삭제되며 회사 서버로 전송되지 않습니다.
+                        ※ 이 앱은 Google AdMob 을 통해 이용자가 원할 때 보는 보상형 광고(자리를 비운 동안 받은 보상 2배, 공격력·공격 속도·금화 버프, 던전 입장권, 상점 광고 선물)를 제공하며, 이 과정에서 Google 및 광고 파트너가 광고 식별자(Android 는 AAID, iPhone 은 이용자가 「추적 허용」에 동의한 경우에만 IDFA), IP 주소에 기반한 대략적인 위치, 광고 노출·클릭 등 앱 상호작용 정보를 수집·이용할 수 있습니다. 이용 목적은 광고 게재, 광고 실적 측정, 부정 이용 방지이며 모든 전송은 암호화된 연결(HTTPS)로 이루어집니다.
                         자세한 내용은 <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer" className="underline hover:text-zinc-900">Google 개인정보처리방침</a> 및{' '}
                         <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noreferrer" className="underline hover:text-zinc-900">Google 파트너 사이트 정책</a>을 참고하시기 바랍니다.
-                        이용자는 기기의 [설정 &gt; 개인정보 보호 &gt; 광고] 에서 광고 식별자를 재설정하거나 삭제할 수 있습니다.
-                        ※ 서비스 개선을 위해 Google 애널리틱스를 통해 익명 이용 통계(플레이한 밤 수, 판이 끝난 사유, 세운 구조물과 선택한 강화 항목, 상점 구매 등)가 수집됩니다.
-                        이 통계는 앱 설치 시 생성되는 무작위 식별자로만 구분되며 광고 식별자나 개인을 식별하는 정보를 포함하지 않고, 이용 목적은 게임 난이도 조정 등 서비스 개선에 한정됩니다.
-                        앱을 삭제하면 해당 식별자도 함께 삭제됩니다.
-                        유럽경제지역(EEA)·영국·스위스 이용자에게는 Google 사용자 메시지 플랫폼(UMP)을 통해 광고 개인 맞춤 설정에 관한 동의를 요청하며,
-                        동의한 뒤에도 기기의 [설정 &gt; Google &gt; 광고] 에서 광고 식별자를 재설정하거나 맞춤 광고를 해제할 수 있습니다.
+                        이용자는 Android 기기의 [설정 &gt; Google &gt; 광고] 에서 광고 식별자를 재설정하거나 삭제할 수 있고, iPhone 은 처음 실행할 때 추적 허용 여부를 물으며 [설정 &gt; 개인정보 보호 및 보안 &gt; 추적] 에서 언제든 바꿀 수 있습니다. 광고 제거 상품을 구매하면 보상형 광고의 보상을 광고 없이 바로 받습니다.
+                        ※ 서비스 개선을 위해 Google 애널리틱스(Firebase)를 통해 이용 통계(앱 실행, 스테이지 돌파, 동료 뽑기, 던전 도전, 보상형 광고 시청과 건너뜀, 상점 구매 누름과 구매 결과(완료·확인 실패·환불 회수), 비정상 종료와 진단 정보, 기기 종류·국가 등)가 수집됩니다.
+                        이 통계는 앱 설치 시 생성되는 식별자로 구분되며 이름·이메일 등 개인을 직접 식별하는 정보를 포함하지 않고, 이용 목적은 게임 난이도 조정과 오류 수정 등 서비스 개선에 한정됩니다.
+                        ※ 인앱 결제(보석, 초보 모험가 꾸러미, 광고 제거, 성장 패스, 보석 저금통, 3배속)는 Android 는 Google Play 결제, iPhone 은 App Store 결제로 처리되며, 회사는 결제 수단 등 결제 정보를 받지 않습니다.
+                        ※ 결제 확인: 상품을 구매하면 구매 토큰(Android) 또는 거래 번호와 구매를 기기에 묶기 위해 앱이 만든 무작위 값(iPhone)이 회사의 확인 서버(Vultr Holdings, Inc. · 대한민국 서울 리전)를 거쳐 Google 또는 Apple 에 전달되어 구매가 실제로 완료되었는지, 이후 환불 · 취소되었는지 확인하며, 환불 · 취소된 구매로 지급한 상품(보석 · 광고 제거 · 꾸러미 · 성장 패스 · 3배속)은 회수합니다. 이 정보는 확인 서버에 저장되지 않으며, 서버는 IP 주소를 저장하지 않습니다(과도한 요청을 막기 위해 1분 동안만 메모리에 두고 지웁니다).
+                        ※ 환불 요청 회신: 이용자가 Apple 에 환불을 요청하거나 Google Play 결제를 카드사에서 취소하면, 해당 플랫폼의 요청에 따라 그 구매의 상품 지급 여부와 회사의 의견을 해당 플랫폼에 회신할 수 있습니다. 진행 기록과 사용량은 회신하지 않습니다.
+                        ※ 업데이트 안내: 앱은 실행할 때 www.damso.app 에서 최신 버전 번호와 공지를 읽어 옵니다. 이때 개인정보는 보내지 않습니다.
+                        유럽경제지역(EEA)·영국·스위스 및 미국 일부 주 이용자에게는 Google 사용자 메시지 플랫폼(UMP)을 통해 광고 개인 맞춤 설정에 관한 동의를 요청하며, 동의한 뒤에도 게임 내 [설정 &gt; 광고 개인정보 설정] 에서 언제든지 설정을 변경하거나 동의를 철회할 수 있습니다.
                         이 앱은 만 13세 미만 아동을 대상으로 하지 않으며, 광고 수위는 청소년 등급 이하로 제한됩니다.
                     </li>
                     <li>
@@ -247,11 +248,11 @@ function PrivacyKo() {
                     <li>이용자가 사전에 동의한 경우</li>
                     <li>법령의 규정에 의거하거나, 수사 목적으로 법령에 정해진 절차와 방법에 따라 수사기관의 요구가 있는 경우</li>
                     <li>하늘바다(Haneulbada)에서 이용자가 Apple 에 환불을 요청하거나 Google Play 결제를 카드사에서 취소한 경우, 해당 플랫폼(Apple Inc. · Google LLC)의 요청에 따라 그 구매의 상품 지급 여부와 사용 비율을 회신하기 위해 제공되는 경우</li>
-                    <li>트위스트 잼(Twist Jam)·뽀꼬삐 원정대·지붕 타는 개구리(Rooftop Frog)·펑! 철거왕(BOOM! Demolition)·건라인(Gunline)에서 이용자가 Apple 에 환불을 요청하거나 Google Play 결제를 카드사에서 취소한 경우, 해당 플랫폼(Apple Inc. · Google LLC)의 요청에 따라 그 구매의 상품 지급 여부와 회사의 의견을 회신하기 위해 제공되는 경우</li>
-                    <li>키네틱코어(KineticCore)·건라인(Gunline)·집지키기(HomeKeep)·신전으로(To the Sanctum)·트위스트 잼(Twist Jam)·하늘바다(Haneulbada)·뽀꼬삐 원정대·지붕 타는 개구리(Rooftop Frog)·펑! 철거왕(BOOM! Demolition)의 광고 게재를 위해 Google AdMob 및 광고 파트너에게 광고 식별자, 대략적인 위치, 앱 상호작용 정보가 제공되는 경우</li>
+                    <li>트위스트 잼(Twist Jam)·뽀꼬삐 원정대·지붕 타는 개구리(Rooftop Frog)·펑! 철거왕(BOOM! Demolition)·건라인(Gunline)·꼬마 원정대 키우기(HomeKeep)에서 이용자가 Apple 에 환불을 요청하거나 Google Play 결제를 카드사에서 취소한 경우, 해당 플랫폼(Apple Inc. · Google LLC)의 요청에 따라 그 구매의 상품 지급 여부와 회사의 의견을 회신하기 위해 제공되는 경우</li>
+                    <li>키네틱코어(KineticCore)·건라인(Gunline)·꼬마 원정대 키우기(HomeKeep)·신전으로(To the Sanctum)·트위스트 잼(Twist Jam)·하늘바다(Haneulbada)·뽀꼬삐 원정대·지붕 타는 개구리(Rooftop Frog)·펑! 철거왕(BOOM! Demolition)의 광고 게재를 위해 Google AdMob 및 광고 파트너에게 광고 식별자, 대략적인 위치, 앱 상호작용 정보가 제공되는 경우</li>
                 </ul>
                 <p className="mt-3">
-                    한편 키네틱코어(KineticCore)·건라인(Gunline)·집지키기(HomeKeep)·신전으로(To the Sanctum)·트위스트 잼(Twist Jam)·하늘바다(Haneulbada)·뽀꼬삐 원정대·지붕 타는 개구리(Rooftop Frog)·펑! 철거왕(BOOM! Demolition)의 이용 통계 분석은 Google 애널리틱스에 <span className="font-medium text-zinc-900">처리위탁</span>하고 있습니다.
+                    한편 키네틱코어(KineticCore)·건라인(Gunline)·꼬마 원정대 키우기(HomeKeep)·신전으로(To the Sanctum)·트위스트 잼(Twist Jam)·하늘바다(Haneulbada)·뽀꼬삐 원정대·지붕 타는 개구리(Rooftop Frog)·펑! 철거왕(BOOM! Demolition)의 이용 통계 분석은 Google 애널리틱스에 <span className="font-medium text-zinc-900">처리위탁</span>하고 있습니다.
                     이는 회사를 대신하여 통계를 처리하는 것으로 제3자 제공에 해당하지 않으며, 수탁자는 위탁 목적 외의 용도로 해당 정보를 이용할 수 없습니다.
                 </p>
             </section>
@@ -279,7 +280,7 @@ function PrivacyKo() {
 
             <section>
                 <h2 className="text-lg font-semibold text-zinc-900 mb-3">7. 개인정보처리방침 변경</h2>
-                <p>이 개인정보처리방침은 2026년 11월 15일부터 적용되며, 법령 및 방침에 따른 변경내용의 추가, 삭제 및 정정이 있는 경우에는 변경사항의 시행 7일 전부터 공지사항을 통하여 고지할 것입니다.</p>
+                <p>이 개인정보처리방침은 2026년 12월 1일부터 적용되며, 법령 및 방침에 따른 변경내용의 추가, 삭제 및 정정이 있는 경우에는 변경사항의 시행 7일 전부터 공지사항을 통하여 고지할 것입니다.</p>
             </section>
         </div>
     );
@@ -356,21 +357,21 @@ function PrivacyEn() {
                         This app is not directed to children under 13, and ad content is limited to teen-rated or lower.
                     </li>
                     <li>
-                        <span className="font-medium text-zinc-900">HomeKeep:</span>
+                        <span className="font-medium text-zinc-900">HomeKeep (꼬마 원정대 키우기):</span>
                         No account or login is required, and no directly identifying information such as name, email address, or phone number is collected.
-                        Game records (furthest night reached, clear count and best clear time, in-game currency, upgrade state, unlock list, and settings) are stored only on the user's device, are deleted when the app is uninstalled, and are never transmitted to the Company's servers.
-                        * This app serves rewarded ads (continue after the cabin falls) through Google AdMob. In this process, Google and its advertising partners may collect and use the advertising identifier (AAID),
-                        approximate location derived from the IP address, and app interaction data such as ad impressions and clicks. The purposes are ad delivery, ad performance measurement, and fraud prevention, and all transmission uses an encrypted connection (HTTPS).
+                        Game records (stage progress, gold, gems and keys held, equipment, companion, skill and growth state, check-in, quest and mailbox records, piggy bank balance, growth pass claim records, remaining ad buff time, and settings) and purchase records are encrypted and stored only on the user's device, are deleted when the app is uninstalled, and are not sent to the Company's server.
+                        * This app serves rewarded ads that users choose to watch (double the rewards earned while away, attack, attack speed and gold buffs, dungeon tickets, and the shop ad gift) through Google AdMob. In this process, Google and its advertising partners may collect and use the advertising identifier (AAID on Android; on iPhone, the IDFA only if the user allows tracking), approximate location derived from the IP address, and app interaction data such as ad impressions and clicks. The purposes are ad delivery, ad performance measurement, and fraud prevention, and all transmission uses an encrypted connection (HTTPS).
                         For details, see the <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer" className="underline hover:text-zinc-900">Google Privacy Policy</a> and{' '}
                         <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noreferrer" className="underline hover:text-zinc-900">Google Partner Sites Policy</a>.
-                        Users can reset or delete the advertising identifier under [Settings &gt; Privacy &gt; Ads] on their device.
-                        * To improve the service, anonymous usage statistics (nights played, how the run ended, which structures were built and which upgrades were chosen, shop purchases) are collected through Google Analytics.
-                        These statistics are distinguished only by a random identifier generated at app installation, contain no advertising identifier or directly identifying information, and are used solely to improve the service, such as tuning game difficulty.
-                        The identifier is deleted when the app is uninstalled.
-                        Users in the European Economic Area, the United Kingdom, and Switzerland are asked for consent to personalized advertising through
-                        Google's User Messaging Platform (UMP), and may reset the advertising identifier or opt out of personalized ads at any time under
-                        [Settings &gt; Google &gt; Ads] on their device.
-                        This app is not directed to children under 13, and ad content is limited to a teen rating or below.
+                        On Android, users can reset or delete the advertising identifier under [Settings &gt; Google &gt; Ads]; on iPhone, the app asks for tracking permission at first launch and users can change it at any time under [Settings &gt; Privacy &amp; Security &gt; Tracking]. Buying the Remove Ads item grants rewarded-ad rewards immediately without ads.
+                        * To improve the service, usage statistics (app launches, stages cleared, companion summons, dungeon attempts, rewarded ads watched and skipped, shop purchase taps and purchase results (completed, verification failed, taken back after refund), crashes and diagnostics, device type, country, and similar) are collected through Google Analytics (Firebase).
+                        These statistics are identified by an identifier created when the app is installed, do not include information that directly identifies a person such as a name or email address, and are used only to improve the service, such as adjusting game difficulty and fixing errors.
+                        * In-app purchases (gems, the starter adventurer pack, Remove Ads, the growth pass, the gem piggy bank, and 3x speed) are processed by Google Play billing on Android and App Store billing on iPhone. The Company does not receive payment information such as payment methods.
+                        * Purchase verification: when a product is purchased, the purchase token (Android) or the transaction ID and a random value created by the app to tie the purchase to the device (iPhone) pass through the Company's verification server (Vultr Holdings, Inc., Seoul, Republic of Korea region) to Google or Apple to confirm the purchase was completed and whether it was later refunded or cancelled; items granted for a refunded or cancelled purchase (gems, Remove Ads, packs, the growth pass, 3x speed) are taken back. This information is not stored on the verification server, and the server does not store IP addresses (they are kept in memory for one minute only to block excessive requests).
+                        * Refund request replies: if a user asks Apple for a refund or has a Google Play payment reversed through their card issuer, the Company may answer that platform's request with whether the item was delivered and the Company's opinion. Play records and usage are not sent.
+                        * Update notice: at launch the app reads the latest version number and notices from www.damso.app. No personal information is sent.
+                        Users in the European Economic Area (EEA), the United Kingdom, Switzerland, and certain U.S. states are asked for consent regarding ad personalization through Google's User Messaging Platform (UMP), and can change the setting or withdraw consent at any time in the game under [Settings &gt; Ad Privacy Settings].
+                        This app is not directed to children under 13, and ad content is limited to teen-rated or lower.
                     </li>
                     <li>
                         <span className="font-medium text-zinc-900">To the Sanctum:</span>
@@ -498,7 +499,7 @@ function PrivacyEn() {
                     <li>When the user has given prior consent</li>
                     <li>When required by law or when requested by investigative agencies following legal procedures</li>
                     <li>When, in Haneulbada, a user asks Apple for a refund or has a Google Play payment reversed through their card issuer, and whether the item was delivered and the share used are provided to that platform (Apple Inc. or Google LLC) to answer its request</li>
-                    <li>When, in Twist Jam, Pawpaw Expedition, Rooftop Frog, BOOM! Demolition, or Gunline, a user asks Apple for a refund or has a Google Play payment reversed through their card issuer, and whether the item was delivered and the Company's opinion are provided to that platform (Apple Inc. or Google LLC) to answer its request</li>
+                    <li>When, in Twist Jam, Pawpaw Expedition, Rooftop Frog, BOOM! Demolition, Gunline, or HomeKeep, a user asks Apple for a refund or has a Google Play payment reversed through their card issuer, and whether the item was delivered and the Company's opinion are provided to that platform (Apple Inc. or Google LLC) to answer its request</li>
                     <li>When the advertising identifier, approximate location, and app interaction data are provided to Google AdMob and its advertising partners in order to serve ads in KineticCore, Gunline, HomeKeep, To the Sanctum, Twist Jam, Haneulbada, Pawpaw Expedition, Rooftop Frog, and BOOM! Demolition</li>
                 </ul>
                 <p className="mt-3">
@@ -530,7 +531,7 @@ function PrivacyEn() {
 
             <section>
                 <h2 className="text-lg font-semibold text-zinc-900 mb-3">7. Changes to Privacy Policy</h2>
-                <p>This Privacy Policy is effective from November 15, 2026. Any additions, deletions, or modifications will be announced through notices at least 7 days before implementation.</p>
+                <p>This Privacy Policy is effective from December 1, 2026. Any additions, deletions, or modifications will be announced through notices at least 7 days before implementation.</p>
             </section>
         </div>
     );
