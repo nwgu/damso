@@ -2,7 +2,12 @@ import { useState } from 'react';
 import Layout from '../components/Layout';
 
 function Privacy() {
-    const [lang, setLang] = useState('ko');
+    // 처음 언어 — ?lang=ko|en 이 있으면 그것, 없으면 브라우저 말(한국어가 아니면 영어) · 게임 안 링크가 해외 기기에서 영어로 열리게 (2026-12-08)
+    const [lang, setLang] = useState(() => {
+        const q = new URLSearchParams(window.location.search).get('lang');
+        if (q === 'ko' || q === 'en') return q;
+        return (navigator.language || 'ko').toLowerCase().startsWith('ko') ? 'ko' : 'en';
+    });
 
     return (
         <Layout>
