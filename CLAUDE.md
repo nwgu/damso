@@ -74,11 +74,17 @@ public/<앱>/version.json     {"latest": <version code>, "message": ""}
 앱은 켤 때 이걸 받아서 **`latest > 내 version code` 이면 업데이트 창을 띄우고 막는다**
 (`message` 가 비면 기본 문구). 지금 값:
 
-| 앱 | latest |
-|---|---|
-| `kineticcore` | 6 |
-| `homekeep` | 6 |
-| `gunline` | 4 |
+| 앱 | latest (안드로이드) | latest_ios |
+|---|---|---|
+| `kineticcore` | 6 | — |
+| `homekeep` | 13 | — |
+| `gunline` | 20 | 20 |
+| `haneulbada` | 12 | 11 |
+| `twist` | 7 | 6 |
+| `boom` | 1 | 1 |
+| `pokopi` | 13 | 14 |
+
+(2026-12-11 에 `public/*/version.json` 실제 값으로 다시 맞췄다 — 12-05 에 고친 표가 커밋 안 된 채 다시 낡아 있었다. **이 표보다 파일이 정본이다.** 값을 말하기 전에 파일을 연다. `latest_ios` 가 있는 앱은 아이폰이 그 값과 견준다.)
 
 ### ⚠ 올리는 순서가 정해져 있다
 
