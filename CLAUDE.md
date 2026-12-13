@@ -79,7 +79,7 @@ public/<앱>/version.json     {"latest": <version code>, "message": ""}
 | `kineticcore` | 6 | — |
 | `homekeep` | 13 | — |
 | `gunline` | 24 | 24 |
-| `haneulbada` | 14 | 15 |
+| `haneulbada` | 16 | 15 |
 | `twist` | 7 | 6 |
 | `boom` | 1 | 1 |
 | `pokopi` | 13 | 14 |
