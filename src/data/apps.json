@@ -162,5 +162,14 @@
     "icon": "boomdemolition.png",
     "appStore": "https://apps.apple.com/kr/app/id6839993324",
     "playStore": ""
+  },
+  {
+    "id": 17,
+    "name": "하늘바다 : 기사단 전쟁",
+    "category": "게임",
+    "description": "꺼 둬도 사냥은 계속되고, 필드에서 마주치면 언제든 싸운다. 기사단을 맺고 매주 성을 뺏는 세로형 방치 MMORPG",
+    "icon": "haneulknights.png",
+    "appStore": "",
+    "playStore": ""
   }
 ]
