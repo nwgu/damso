@@ -35,7 +35,7 @@ function Privacy() {
                 {lang === 'ko' ? <PrivacyKo /> : <PrivacyEn />}
 
                 <div className="mt-8 text-sm text-zinc-400">
-                    <p>{lang === 'ko' ? '시행일자: 2026년 12월 1일' : 'Effective Date: December 1, 2026'}</p>
+                    <p>{lang === 'ko' ? '시행일자: 2026년 12월 15일' : 'Effective Date: December 15, 2026'}</p>
                 </div>
             </div>
         </Layout>
@@ -199,6 +199,24 @@ function PrivacyKo() {
                         ※ 계정 삭제: 게임 안 [메뉴 &gt; 계정 &gt; 계정 삭제]에서 계정과 서버에 보관된 정보를 직접 삭제할 수 있습니다(<a href="/haneulbada/delete" className="underline hover:text-zinc-900">데이터 삭제 안내</a>). 이 앱은 만 14세 미만 아동을 대상으로 하지 않습니다.
                     </li>
                     <li>
+                        <span className="font-medium text-zinc-900">하늘바다 : 기사단 전쟁(Haneulbada: Knights War):</span>
+                        회원가입이 없으며 이름, 전화번호, 생년월일, 주소를 수집하지 않습니다. 이메일은 이용자가 문의 메일을 보낼 때만 받습니다.
+                        여러 이용자가 같은 서버에서 함께 하는 온라인 게임이라 게임을 하는 동안 회사 서버에서 다음 정보가 처리됩니다.
+                        ① 게임 계정: 서버가 만든 무작위 회원번호와 접속 열쇠(서버에는 해시로만 보관) ② 계정 연동(선택): Android 는 Google Play 게임즈 플레이어 식별자, iPhone 은 Apple 이 이 앱에만 주는 사용자 식별자(해시로만 보관 · 이름·이메일은 받지 않습니다)
+                        ③ 게임 이용 정보: 캐릭터 이름, 레벨, 장비, 재화 보유량, 기사단, 순위, 필드 분쟁 기록(원수 · 현상금), 강화·뽑기·합성·제작 결과, 거래소 등록·거래 기록 ④ 재화 원장: 다이아·소금·은화의 모든 증감(양, 이유, 시각)
+                        ⑤ 구매 기록: 상품, 구매 시각, Google Play 주문 번호 또는 App Store 거래 번호, 지급 내용, 환불·결제 취소 기록(결제 수단 정보는 받지 않습니다) ⑥ 채팅: 보낸 글(전체·채널·기사단·귓속말), 시각, 받는 사람(귓속말), 차단 목록, 신고 기록
+                        ⑦ 기기 정보와 기기 확인: 운영체제와 판, 기기 모델, 언어, 앱 판 번호, Google Play Integrity 또는 Apple App Attest 판정 ⑧ 접속 기록: IP 주소, 접속 시각, 서버가 받은 요청과 처리 결과, 요청 빈도 통계(매크로 탐지용).
+                        ※ 다른 이용자에게 보이는 정보: 캐릭터 이름, 레벨, 기사단, 순위, 채팅 글, 필드에서의 위치와 분쟁 기록은 같은 서버의 다른 이용자에게 보입니다.
+                        ※ 보유 기간: ①②③⑦(판정)은 계정 삭제 시까지(삭제하면 지체 없이 파기), ④⑤는 분쟁·환불 처리와 「전자상거래 등에서의 소비자보호에 관한 법률」에 따라 5년(계정을 삭제해도 남습니다), ⑥ 채팅 글은 90일·신고 기록은 1년, ⑦(기기 정보)·⑧은 90일 뒤 자동 삭제됩니다.
+                        ※ 이용 목적: 계정 식별과 다른 기기에서 이어 하기, 게임 진행(사냥 정산·강화·거래·공성 등 결과의 결정과 기록), 구매 확인과 지급(환불·취소된 구매로 지급한 상품은 회수), 채팅 운영과 신고 처리, 비인가 프로그램·매크로·다계정·부정 거래 방지.
+                        ※ 처리위탁: 게임 서버 운영과 데이터 보관은 Vultr Holdings, Inc.(대한민국 서울 리전 — 데이터는 국내에 보관), 인앱 결제 처리와 구매 확인, 계정 연동 확인, 기기 확인은 Android 는 Google LLC, iPhone 은 Apple Inc.(미국)가 맡습니다.
+                        ※ 환불 요청 회신: 이용자가 Apple 에 환불을 요청하거나 Google Play 결제를 카드사에서 취소하면, 해당 플랫폼의 요청에 따라 그 구매의 상품 지급 여부와 사용 비율을 해당 플랫폼에 회신할 수 있습니다.
+                        ※ 이 앱은 Google AdMob 을 통해 보상형 광고(꺼 둔 보상 2배 등)를 제공하며, 이 과정에서 Google 및 광고 파트너가 광고 식별자(IDFA·AAID), IP 주소에 기반한 대략적인 위치, 광고 노출·클릭 등 앱 상호작용 정보를 수집·이용할 수 있습니다.
+                        광고 보상은 Google 이 회사 서버에 시청 완료를 알려 확인합니다. iOS 에서는 앱 추적 투명성(ATT) 요청에 허용한 경우에만 광고 식별자가 사용됩니다. 유럽경제지역(EEA)·영국·스위스 이용자에게는 Google 사용자 메시지 플랫폼(UMP)으로 광고 개인 맞춤 설정 동의를 요청합니다.
+                        ※ 서비스 개선을 위해 Google 애널리틱스(Firebase)로 이용 통계(앱 실행과 이용 시간, 레벨, 강화·뽑기 결과, 광고 시청, 구매한 상품, 기기 종류·국가 등)가 수집됩니다. 이름·이메일 등 개인을 직접 식별하는 정보는 포함하지 않습니다.
+                        ※ 계정 삭제: 게임 안 [설정 &gt; 계정 삭제]에서 계정과 서버에 보관된 정보를 직접 삭제할 수 있습니다(위 보유 기간에 따라 남는 기록 제외). 이 앱은 만 14세 미만 아동을 대상으로 하지 않습니다.
+                    </li>
+                    <li>
                         <span className="font-medium text-zinc-900">지붕 타는 개구리(Rooftop Frog):</span>
                         회원가입·로그인이 없으며 이름, 이메일, 전화번호 등 개인을 직접 식별하는 정보를 수집하지 않습니다.
                         게임 기록(깬 단계와 별, 최고 점수, 설정)과 광고 제거 구매 기록은 사용자 기기 내부에만 저장되고 앱 삭제 시 함께 삭제되며 회사 서버로 전송되지 않습니다.
@@ -253,12 +271,12 @@ function PrivacyKo() {
                 <ul className="list-disc pl-6 mt-2 space-y-1">
                     <li>이용자가 사전에 동의한 경우</li>
                     <li>법령의 규정에 의거하거나, 수사 목적으로 법령에 정해진 절차와 방법에 따라 수사기관의 요구가 있는 경우</li>
-                    <li>하늘바다(Haneulbada)에서 이용자가 Apple 에 환불을 요청하거나 Google Play 결제를 카드사에서 취소한 경우, 해당 플랫폼(Apple Inc. · Google LLC)의 요청에 따라 그 구매의 상품 지급 여부와 사용 비율을 회신하기 위해 제공되는 경우</li>
+                    <li>하늘바다(Haneulbada)와 하늘바다 : 기사단 전쟁(Haneulbada: Knights War)에서 이용자가 Apple 에 환불을 요청하거나 Google Play 결제를 카드사에서 취소한 경우, 해당 플랫폼(Apple Inc. · Google LLC)의 요청에 따라 그 구매의 상품 지급 여부와 사용 비율을 회신하기 위해 제공되는 경우</li>
                     <li>트위스트 잼(Twist Jam)·뽀꼬삐 원정대·지붕 타는 개구리(Rooftop Frog)·펑! 철거왕(BOOM! Demolition)·건라인(Gunline)·꼬마 원정대 키우기(HomeKeep)에서 이용자가 Apple 에 환불을 요청하거나 Google Play 결제를 카드사에서 취소한 경우, 해당 플랫폼(Apple Inc. · Google LLC)의 요청에 따라 그 구매의 상품 지급 여부와 회사의 의견을 회신하기 위해 제공되는 경우</li>
-                    <li>키네틱코어(KineticCore)·건라인(Gunline)·꼬마 원정대 키우기(HomeKeep)·신전으로(To the Sanctum)·트위스트 잼(Twist Jam)·하늘바다(Haneulbada)·뽀꼬삐 원정대·지붕 타는 개구리(Rooftop Frog)·펑! 철거왕(BOOM! Demolition)의 광고 게재를 위해 Google AdMob 및 광고 파트너에게 광고 식별자, 대략적인 위치, 앱 상호작용 정보가 제공되는 경우</li>
+                    <li>키네틱코어(KineticCore)·건라인(Gunline)·꼬마 원정대 키우기(HomeKeep)·신전으로(To the Sanctum)·트위스트 잼(Twist Jam)·하늘바다(Haneulbada)·하늘바다 : 기사단 전쟁(Haneulbada: Knights War)·뽀꼬삐 원정대·지붕 타는 개구리(Rooftop Frog)·펑! 철거왕(BOOM! Demolition)의 광고 게재를 위해 Google AdMob 및 광고 파트너에게 광고 식별자, 대략적인 위치, 앱 상호작용 정보가 제공되는 경우</li>
                 </ul>
                 <p className="mt-3">
-                    한편 키네틱코어(KineticCore)·건라인(Gunline)·꼬마 원정대 키우기(HomeKeep)·신전으로(To the Sanctum)·트위스트 잼(Twist Jam)·하늘바다(Haneulbada)·뽀꼬삐 원정대·지붕 타는 개구리(Rooftop Frog)·펑! 철거왕(BOOM! Demolition)의 이용 통계 분석은 Google 애널리틱스에 <span className="font-medium text-zinc-900">처리위탁</span>하고 있습니다.
+                    한편 키네틱코어(KineticCore)·건라인(Gunline)·꼬마 원정대 키우기(HomeKeep)·신전으로(To the Sanctum)·트위스트 잼(Twist Jam)·하늘바다(Haneulbada)·하늘바다 : 기사단 전쟁(Haneulbada: Knights War)·뽀꼬삐 원정대·지붕 타는 개구리(Rooftop Frog)·펑! 철거왕(BOOM! Demolition)의 이용 통계 분석은 Google 애널리틱스에 <span className="font-medium text-zinc-900">처리위탁</span>하고 있습니다.
                     이는 회사를 대신하여 통계를 처리하는 것으로 제3자 제공에 해당하지 않으며, 수탁자는 위탁 목적 외의 용도로 해당 정보를 이용할 수 없습니다.
                 </p>
             </section>
@@ -451,6 +469,24 @@ function PrivacyEn() {
                         * Account deletion: the account and the information stored on the server can be deleted directly in the game under [Menu &gt; Account &gt; Delete account] (<a href="/haneulbada/delete" className="underline hover:text-zinc-900">data deletion guide</a>). This app is not directed to children under 14.
                     </li>
                     <li>
+                        <span className="font-medium text-zinc-900">Haneulbada: Knights War:</span>
+                        No sign-up is required, and we do not collect name, phone number, date of birth, or address. An email address is received only when a user sends us an inquiry.
+                        Because this is an online game played together with other users on the same server, the following information is processed on the company's servers while the game is played.
+                        (1) Game account: a random member number created by the server and a login key (stored only as a hash) (2) Account linking (optional): the Google Play Games player ID on Android or the user ID Apple gives only to this app on iPhone (stored only as a hash; no name or email)
+                        (3) Game data: character name, level, gear, currency balances, knights order, rankings, field conflict records (enemies and bounties), enhancement, draw, fusion and crafting results, and market listings and trades (4) Currency ledger: every change of diamonds, salt and silver (amount, reason, time)
+                        (5) Purchase records: product, purchase time, Google Play order number or App Store transaction ID, what was delivered, and refund or chargeback records (no payment method details) (6) Chat: messages sent (all, channel, knights order, whisper), time, recipient (whisper), block list, and reports
+                        (7) Device information and device checks: OS and version, device model, language, app version, and the Google Play Integrity or Apple App Attest verdict (8) Access logs: IP address, access time, requests received and their results, and request frequency statistics (for macro detection).
+                        * Information visible to other users: character name, level, knights order, rankings, chat messages, field position and conflict records are visible to other users on the same server.
+                        * Retention: (1)(2)(3) and the verdicts in (7) until the account is deleted (destroyed without delay on deletion); (4)(5) for 5 years for disputes and refunds and under the Korean Act on Consumer Protection in Electronic Commerce (kept even after account deletion); chat messages in (6) for 90 days and reports for 1 year; device information in (7) and (8) are deleted automatically after 90 days.
+                        * Purposes: identifying the account and continuing on another device, running the game (deciding and recording hunting, enhancement, trade and siege results), confirming and delivering purchases (items from refunded or cancelled purchases are recovered), chat moderation and handling reports, and preventing unauthorized programs, macros, multiple accounts and fraudulent trades.
+                        * Processors: game server operation and data storage by Vultr Holdings, Inc. (Seoul, Republic of Korea region; data stored in Korea); in-app payment, purchase confirmation, account linking and device checks by Google LLC on Android and Apple Inc. on iPhone (United States).
+                        * Refund request responses: when a user asks Apple for a refund or has a Google Play payment reversed through their card issuer, whether the item was delivered and the share used may be provided to that platform at its request.
+                        * This app offers rewarded ads (such as doubling offline rewards) through Google AdMob, during which Google and its advertising partners may collect and use the advertising identifier (IDFA/AAID), approximate location based on IP address, and app interaction data such as ad impressions and clicks.
+                        Ad rewards are confirmed by Google notifying the company's server that the ad was watched. On iOS, the advertising identifier is used only if the user allows the App Tracking Transparency request. Users in the EEA, the UK and Switzerland are asked for consent to ad personalization through Google's User Messaging Platform (UMP).
+                        * Usage statistics (app launches and play time, level, enhancement and draw results, ads watched, products purchased, device type, country, etc.) are collected through Google Analytics (Firebase) to improve the service. They contain no directly identifying information such as name or email.
+                        * Account deletion: the account and the information stored on the server can be deleted directly in the game under [Settings &gt; Delete account] (except records kept for the retention periods above). This app is not directed to children under 14.
+                    </li>
+                    <li>
                         <span className="font-medium text-zinc-900">Rooftop Frog:</span>
                         No account or login is required, and no directly identifying information such as name, email address, or phone number is collected.
                         Game records (stages cleared and stars, best scores, and settings) and the Remove Ads purchase record are stored only on the user's device, are deleted when the app is uninstalled, and are not sent to the Company's server.
@@ -505,12 +541,12 @@ function PrivacyEn() {
                 <ul className="list-disc pl-6 mt-2 space-y-1">
                     <li>When the user has given prior consent</li>
                     <li>When required by law or when requested by investigative agencies following legal procedures</li>
-                    <li>When, in Haneulbada, a user asks Apple for a refund or has a Google Play payment reversed through their card issuer, and whether the item was delivered and the share used are provided to that platform (Apple Inc. or Google LLC) to answer its request</li>
+                    <li>When, in Haneulbada or Haneulbada: Knights War, a user asks Apple for a refund or has a Google Play payment reversed through their card issuer, and whether the item was delivered and the share used are provided to that platform (Apple Inc. or Google LLC) to answer its request</li>
                     <li>When, in Twist Jam, Pawpaw Expedition, Rooftop Frog, BOOM! Demolition, Gunline, or HomeKeep, a user asks Apple for a refund or has a Google Play payment reversed through their card issuer, and whether the item was delivered and the Company's opinion are provided to that platform (Apple Inc. or Google LLC) to answer its request</li>
-                    <li>When the advertising identifier, approximate location, and app interaction data are provided to Google AdMob and its advertising partners in order to serve ads in KineticCore, Gunline, HomeKeep, To the Sanctum, Twist Jam, Haneulbada, Pawpaw Expedition, Rooftop Frog, and BOOM! Demolition</li>
+                    <li>When the advertising identifier, approximate location, and app interaction data are provided to Google AdMob and its advertising partners in order to serve ads in KineticCore, Gunline, HomeKeep, To the Sanctum, Twist Jam, Haneulbada, Haneulbada: Knights War, Pawpaw Expedition, Rooftop Frog, and BOOM! Demolition</li>
                 </ul>
                 <p className="mt-3">
-                    Separately, usage statistics analysis for KineticCore, Gunline, HomeKeep, To the Sanctum, Twist Jam, Haneulbada, Pawpaw Expedition, Rooftop Frog, and BOOM! Demolition is <span className="font-medium text-zinc-900">entrusted</span> to Google Analytics.
+                    Separately, usage statistics analysis for KineticCore, Gunline, HomeKeep, To the Sanctum, Twist Jam, Haneulbada, Haneulbada: Knights War, Pawpaw Expedition, Rooftop Frog, and BOOM! Demolition is <span className="font-medium text-zinc-900">entrusted</span> to Google Analytics.
                     Google Analytics processes this data on the Company's behalf, which does not constitute provision to a third party, and the processor may not use the information for any purpose beyond the entrusted scope.
                 </p>
             </section>
