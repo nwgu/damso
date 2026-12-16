@@ -6,8 +6,9 @@
 //   남는 것(개인정보처리방침과 같게): 구매 기록 · 재화 원장 5년, 채팅 글 90일 · 신고 1년, 접속 기록 90일.
 import { useState } from 'react';
 import Layout from '../components/Layout';
-import ODDS_KO from '../data/haneulknights/odds_ko.md?raw';
-import ODDS_EN from '../data/haneulknights/odds_en.md?raw';
+// 게임 저장소가 만든 문서 사본(legal/publish_odds.py) — 빈칸이 남은 문서는 복사되지 않아 없을 수 있다
+const DOCS = import.meta.glob('../data/haneulknights/*.md', { query: '?raw', import: 'default', eager: true });
+const doc = (name) => DOCS[`../data/haneulknights/${name}.md`];
 import Markdown from '../components/Markdown';
 
 const MAIL = 'contact@damso.app';
@@ -90,13 +91,12 @@ export function HaneulknightsDelete() {
     );
 }
 
-// 확률 정보 (2026-12-16) — 게임산업법 제33조 · 게임 안 「확률 정보」 링크가 여기로 온다.
-// ⚠⚠⚠ 아래 두 .md 는 게임 저장소(haneulclassic/legal/probability_*.md)의 **사본**이다. 손으로 고치지 않는다.
-//     게임 쪽에서 표 → make_probability.py → legal/publish_odds.py 로 여기에 복사하고,
-//     게임의 출시 확인(tools/release_check.sh)이 두 벌이 같은지 본다 — 갈리면 출시판을 못 뽑는다.
-
-export function HaneulknightsOdds() {
+// 확률 정보 · 이용약관 · 약속 (2026-12-16) — 게임 안 링크가 여기로 온다.
+// ⚠⚠⚠ src/data/haneulknights/*.md 는 게임 저장소(haneulclassic/legal/*.md)의 **사본**이다. 손으로 고치지 않는다.
+//     게임 쪽 legal/publish_odds.py 가 복사하고, 게임의 출시 확인(tools/release_check.sh)이 두 벌이 같은지 본다.
+function KnightsDoc({ name, titleKo, titleEn }) {
     const [lang, setLang] = useState('ko');
+    const src = doc(`${name}_${lang}`);
     return (
         <Layout>
             <div className="max-w-4xl mx-auto px-6 py-12">
@@ -105,7 +105,7 @@ export function HaneulknightsOdds() {
                     <span className="text-sm font-semibold text-zinc-500">{lang === 'ko' ? '하늘바다 : 기사단 전쟁' : 'Haneulbada: Knights War'}</span>
                 </div>
                 <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
-                    <h1 className="text-2xl font-semibold text-zinc-900 break-keep">{lang === 'ko' ? '하늘바다 : 기사단 전쟁 확률 정보' : 'Haneulbada: Knights War Item Odds'}</h1>
+                    <h1 className="text-2xl font-semibold text-zinc-900 break-keep">{lang === 'ko' ? titleKo : titleEn}</h1>
                     <div className="flex bg-zinc-100 rounded-lg p-1 text-sm">
                         {['ko', 'en'].map((l) => (
                             <button key={l} onClick={() => setLang(l)}
@@ -115,8 +115,12 @@ export function HaneulknightsOdds() {
                         ))}
                     </div>
                 </div>
-                <Markdown source={lang === 'ko' ? ODDS_KO : ODDS_EN} />
+                {src ? <Markdown source={src} /> : <p className="text-zinc-500">{lang === 'ko' ? '준비 중입니다.' : 'Coming soon.'}</p>}
             </div>
         </Layout>
     );
 }
+
+export const HaneulknightsOdds = () => <KnightsDoc name="odds" titleKo="하늘바다 : 기사단 전쟁 확률 정보" titleEn="Haneulbada: Knights War Item Odds" />;
+export const HaneulknightsTerms = () => <KnightsDoc name="terms" titleKo="하늘바다 : 기사단 전쟁 이용약관" titleEn="Haneulbada: Knights War Terms of Service" />;
+export const HaneulknightsPromises = () => <KnightsDoc name="promises" titleKo="하늘바다 : 기사단 전쟁 팔지 않는 것" titleEn="Haneulbada: Knights War Our Promises" />;
