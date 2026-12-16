@@ -76,6 +76,13 @@ export default function Markdown({ source, skipTitle = true }) {
                 </li>))}</ul>);
             continue;
         }
+        if (/^\d+\. /.test(line)) {
+            // 번호 목록(약관의 호) — 적힌 번호를 그대로 보인다
+            const items = [];
+            while (i < lines.length && /^\d+\. /.test(lines[i])) { items.push(lines[i]); i++; }
+            blocks.push(<ol key={k} className="pl-4 my-2 space-y-1">{items.map((t, j) => <li key={j}>{inline(t, `${k}-${j}`)}</li>)}</ol>);
+            continue;
+        }
         if (line.startsWith('>')) {
             const q = [];
             while (i < lines.length && lines[i].startsWith('>')) { q.push(lines[i].replace(/^>\s?/, '')); i++; }
@@ -83,7 +90,7 @@ export default function Markdown({ source, skipTitle = true }) {
             continue;
         }
         const p = [];
-        while (i < lines.length && lines[i].trim() !== '' && !/^(#|\||( {2,4})?- |>|-{3,}\s*$)/.test(lines[i])) { p.push(lines[i]); i++; }
+        while (i < lines.length && lines[i].trim() !== '' && !/^(#|\||( {2,4})?- |\d+\. |>|-{3,}\s*$)/.test(lines[i])) { p.push(lines[i]); i++; }
         blocks.push(<p key={k} className="my-3">{inline(p.join(' '), k)}</p>);
     }
     return <div className="text-zinc-600 leading-relaxed break-keep">{blocks}</div>;
