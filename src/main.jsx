@@ -9,7 +9,7 @@ import ChildSafety from './pages/ChildSafety.jsx'
 import { HaneulbadaTerms, HaneulbadaOdds, HaneulbadaDelete } from './pages/Haneulbada.jsx'
 import { GisadoDelete } from './pages/Gisado.jsx'
 import { PokopiOdds } from './pages/Pokopi.jsx'
-import { HaneulknightsDelete } from './pages/Haneulknights.jsx'
+import { HaneulknightsDelete, HaneulknightsOdds } from './pages/Haneulknights.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -24,6 +24,7 @@ createRoot(document.getElementById('root')).render(
         <Route path="/haneulbada/delete" element={<HaneulbadaDelete />} />
         <Route path="/gisado/delete" element={<GisadoDelete />} />
         <Route path="/haneulknights/delete" element={<HaneulknightsDelete />} />
+        <Route path="/haneulknights/odds" element={<HaneulknightsOdds />} />
         <Route path="/pokopi/odds" element={<PokopiOdds />} />
       </Routes>
     </BrowserRouter>

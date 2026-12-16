@@ -6,6 +6,9 @@
 //   남는 것(개인정보처리방침과 같게): 구매 기록 · 재화 원장 5년, 채팅 글 90일 · 신고 1년, 접속 기록 90일.
 import { useState } from 'react';
 import Layout from '../components/Layout';
+import ODDS_KO from '../data/haneulknights/odds_ko.md?raw';
+import ODDS_EN from '../data/haneulknights/odds_en.md?raw';
+import Markdown from '../components/Markdown';
 
 const MAIL = 'contact@damso.app';
 const DATE = { ko: '2026년 12월 15일', en: 'December 15, 2026' };
@@ -82,6 +85,37 @@ export function HaneulknightsDelete() {
                 <div className="mt-8 text-sm text-zinc-400">
                     <p>{lang === 'ko' ? `시행일자: ${DATE.ko}` : `Effective Date: ${DATE.en}`}</p>
                 </div>
+            </div>
+        </Layout>
+    );
+}
+
+// 확률 정보 (2026-12-16) — 게임산업법 제33조 · 게임 안 「확률 정보」 링크가 여기로 온다.
+// ⚠⚠⚠ 아래 두 .md 는 게임 저장소(haneulclassic/legal/probability_*.md)의 **사본**이다. 손으로 고치지 않는다.
+//     게임 쪽에서 표 → make_probability.py → legal/publish_odds.py 로 여기에 복사하고,
+//     게임의 출시 확인(tools/release_check.sh)이 두 벌이 같은지 본다 — 갈리면 출시판을 못 뽑는다.
+
+export function HaneulknightsOdds() {
+    const [lang, setLang] = useState('ko');
+    return (
+        <Layout>
+            <div className="max-w-4xl mx-auto px-6 py-12">
+                <div className="flex items-center gap-3 mb-8">
+                    <img src="/images/haneulknights.png" alt="" className="w-10 h-10 rounded-xl ring-1 ring-black/5" />
+                    <span className="text-sm font-semibold text-zinc-500">{lang === 'ko' ? '하늘바다 : 기사단 전쟁' : 'Haneulbada: Knights War'}</span>
+                </div>
+                <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
+                    <h1 className="text-2xl font-semibold text-zinc-900 break-keep">{lang === 'ko' ? '하늘바다 : 기사단 전쟁 확률 정보' : 'Haneulbada: Knights War Item Odds'}</h1>
+                    <div className="flex bg-zinc-100 rounded-lg p-1 text-sm">
+                        {['ko', 'en'].map((l) => (
+                            <button key={l} onClick={() => setLang(l)}
+                                className={`px-3 py-1.5 rounded-md whitespace-nowrap transition-colors ${lang === l ? 'bg-white text-zinc-900 shadow-sm' : 'text-zinc-500 hover:text-zinc-700'}`}>
+                                {l === 'ko' ? '한국어' : 'English'}
+                            </button>
+                        ))}
+                    </div>
+                </div>
+                <Markdown source={lang === 'ko' ? ODDS_KO : ODDS_EN} />
             </div>
         </Layout>
     );
