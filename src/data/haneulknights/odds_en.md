@@ -106,11 +106,14 @@ One of the 9 gear slots is chosen with equal odds. Rings have two slots, so a ri
 | Ring | 2/9 (about 22.222%) |
 | Earring | 1/9 (about 11.111%) |
 
-- Pity: none.
+- **Pity**: if you do not get Legendary or Mythic gear within 150 chests since your last one (or since your first chest), the 150th chest also gives you a Legendary Gear Selector (bound) on top of its own gear. You pick the slot, so there are no odds. The count resets whenever Legendary or Mythic gear appears.
+  - For reference: the chance of getting no Legendary or Mythic gear in 150 chests is about 22.1%.
+  - Most Diamonds needed to reach pity using 10-chests only: 13,500.
+  - Your count never expires, and the chest screen always shows your current count and how many chests are left until pity.
 
 ## 3. Draws included in bundles
 
-Draws and chests in the bundles below are delivered by mail as tickets (Transformation Draw Tickets and Gear Draw Tickets). Each ticket gives one draw (up to 10 tickets at a time), with **the same odds** as sections 1 and 2. Draws made with tickets count toward Transformation Summon mileage and pity exactly like draws paid with Diamonds. Gear Chests have no mileage or pity.
+Draws and chests in the bundles below are delivered by mail as tickets (Transformation Draw Tickets and Gear Draw Tickets). Each ticket gives one draw (up to 10 tickets at a time), with **the same odds** as sections 1 and 2. Draws made with tickets count toward Transformation Summon and Gear Chest mileage and pity exactly like draws paid with Diamonds.
 
 | Bundle | Contains | Count |
 |---|---|---|
