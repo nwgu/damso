@@ -45,10 +45,8 @@ function AppCard({ app }) {
                 </div>
             </div>
 
-            {/* 링크 줄이 있는 카드만 버튼을 아래로 민다 — 없는 카드까지 밀면 같은 줄의 긴 카드에 맞춰 설명과 버튼 사이가 빈다 */}
-            <p className={`mt-4 text-[14px] leading-relaxed text-zinc-600 break-keep ${app.links?.length > 0 ? 'flex-1' : ''}`}>
-                {app.description}
-            </p>
+            {/* 소개 글은 카드에 싣지 않는다(12-18 사용자 「글씨는 스토어 버튼만」) — apps.json description 칸은 남겨 둔다 */}
+            {app.links?.length > 0 && <div className="flex-1" />}
 
             {released && (
                 <div className="mt-5 flex flex-wrap gap-2">
