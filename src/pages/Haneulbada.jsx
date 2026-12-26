@@ -8,6 +8,7 @@
 //         RATE · DROP_FROM · PITY_STEP · COST         ← blade/server/enhance_defs.gd (무기 강화 · 서버가 굴린다)
 //         OPTS · OPT_COUNT · OPT_SCALE · REROLL_*      ← blade/scripts/data/item_defs.gd (옵션 다시 굴리기 · 게임 안 옵션 탭 「확률 보기」)
 //         RARITY_WEIGHT · LEGEND_* · CH_SET_PICK · Q_* ← blade/scripts/data/item_defs.gd roll() · roll_item() (사냥 장비 · 참고 공개)
+//         OWN_PICK(일반 · 정예 · 상자 · 우두머리) · OWN_HERO ← blade/scripts/data/item_defs.gd (사냥터 전용 장비 · Main.field_pick)
 //         GEAR_MULT · CH_TIER                          ← blade/scripts/data/chapter_defs.gd (hp · tier)
 //   상품 목록은 blade/server/billing_defs.gd (가격은 Google Play 가 정한다 — 여기에 적지 않는다).
 //   계정 삭제 길은 blade/scripts/menu_window.gd (메뉴 → 계정 → 계정 삭제 · 두 번 누른다).
@@ -31,6 +32,8 @@ const LEGEND_CHANCE = 0.12;
 const LEGEND_CHANCE_LATE = 0.35;
 const LEGEND_FROM = 5;
 const CH_SET_PICK = 0.5;
+const OWN_PICK = [0.1, 0.25, 0.25, 0.6];
+const OWN_HERO = 0.15;
 const Q_MIN = 0.85;
 const Q_MAX = 1.15;
 const Q_LEGEND = 0.15;
@@ -343,11 +346,15 @@ export function HaneulbadaOdds() {
                                 <li>{R[3]} 장비가 나오면 그중 {LEGEND_CHANCE * 100}%는 {R[4]}이 됩니다. {LEGEND_FROM}장 이상에서 얻은 장비는 {LEGEND_CHANCE_LATE * 100}%입니다.</li>
                                 <li>등급이 정해지면 그 등급에서 지금까지 열린 장비 중 하나를 같은 확률로 고릅니다. 지금 장에서 새로 나오는 장비가 있으면 {CH_SET_PICK * 100}% 확률로 그중에서 고릅니다. 다른 주인공의 무기는 나오지 않습니다.</li>
                                 <li>품질(주 능력치 배율)은 {Q_MIN * 100}% ~ {Q_MAX * 100}% 사이에서 정해지며, {R[4]}은 {(Q_MIN + Q_LEGEND) * 100}% ~ {(Q_MAX + Q_LEGEND) * 100}% 입니다. 옵션은 2번 표와 같은 규칙으로 붙습니다.</li>
+                                <li>뼈 고개, 난파선 숲 안쪽, 소금 평원에는 그곳에서만 나오는 전용 장비가 있습니다. 이 사냥터에서 장비가 나올 때 일반 적은 {OWN_PICK[0] * 100}%, 정예 적은 {OWN_PICK[1] * 100}%, 상자는 {OWN_PICK[2] * 100}% 확률로 전용 장비가 대신 나옵니다. 우두머리는 일반 장비와 별도로 {OWN_PICK[3] * 100}% 확률로 전용 장비를 하나 더 줍니다.</li>
+                                <li>전용 장비는 지금 주인공이 쓸 수 있는 것 중에서 같은 확률로 고르며, {OWN_HERO * 100}%는 {R[3]}, 나머지는 {R[2]} 등급입니다. 전용 장비는 {R[4]} 등급으로 나오지 않습니다.</li>
                             </>) : (<>
                                 <li>The highest possible grade depends on the enemy, and story and hunting maps have a cap per chapter ({R[Math.min(3, CH_TIER[0])]} in chapters 1–2, {R[Math.min(3, CH_TIER[2])]} from chapter 3). Elite enemies drop {R[2]} or better, and treasure enemies ignore the chapter cap.</li>
                                 <li>When {R[3]} equipment drops, {LEGEND_CHANCE * 100}% of it becomes {R[4]}. For equipment obtained in chapter {LEGEND_FROM} or later, it is {LEGEND_CHANCE_LATE * 100}%.</li>
                                 <li>Once the grade is set, one item is chosen with equal chance from the equipment of that grade unlocked so far. If the current chapter has new equipment, it is chosen from those with {CH_SET_PICK * 100}% chance. Weapons of the other hero do not drop.</li>
                                 <li>Quality (main stat multiplier) is set between {Q_MIN * 100}% and {Q_MAX * 100}%, and {(Q_MIN + Q_LEGEND) * 100}% to {(Q_MAX + Q_LEGEND) * 100}% for {R[4]}. Options follow the same rules as table 2.</li>
+                                <li>Bone Pass, Shipwreck Forest Depths and Salt Flats each have exclusive equipment found only there. When equipment drops on these maps, it is replaced by exclusive equipment with a {OWN_PICK[0] * 100}% chance from normal enemies, {OWN_PICK[1] * 100}% from elite enemies and {OWN_PICK[2] * 100}% from chests. Field bosses have a {OWN_PICK[3] * 100}% chance to drop one exclusive item in addition to regular equipment.</li>
+                                <li>Exclusive equipment is chosen with equal chance from the items the current hero can use. {OWN_HERO * 100}% of it is {R[3]} and the rest is {R[2]}. It never drops as {R[4]}.</li>
                             </>)}
                         </UL>
                     </section>
