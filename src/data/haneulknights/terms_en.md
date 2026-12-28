@@ -135,7 +135,7 @@ Matters not covered by these Terms, and the interpretation of these Terms, follo
 (1) Members must not:
 
 1. provide false information when applying or updating member information;
-2. **trade for real money or trade accounts**: sell, give away, or buy accounts, characters, Diamonds, Salt, items, or other in-game assets for money or any other consideration outside the means provided by the Company. This includes using Market trades as a way to settle payment outside the game, and advertising or brokering such trades;
+2. **trade for real money or trade accounts**: sell, give away, or buy accounts, characters, Diamonds, Salt, Silver, items, or other in-game assets for money or any other consideration outside the means provided by the Company. This includes using Market trades as a way to settle payment outside the game, and advertising or brokering such trades;
 3. impersonate Company staff or operators, post or send messages in someone else's name, pretend to be someone else, or misstate a relationship with someone;
 4. use someone else's credit card, phone, or bank account to buy paid content, or use another Member's account without permission;
 5. collect, store, post, or spread other Members' personal information (real names, phone numbers, bank account numbers, addresses, photos, etc.) without permission;
@@ -303,7 +303,7 @@ Matters not covered by these Terms, and the interpretation of these Terms, follo
 
 (2) **Characters on auto-hunt, and characters that keep hunting while the Member has closed the game, stay in the hunting grounds and can be attacked by other Members. These characters do not fight back.**
 
-(3) When a character falls, offline hunting stops, the character loses some experience and some consumables in its bag, and returns to town. Equipment is not dropped. However, a character with a bounty on it may drop one piece of equipment when it falls. The amounts lost and conditions are shown in the game and in the Operating Policy.
+(3) When a character falls, offline hunting stops, the character loses some experience and some consumables in its bag, and returns to town. Equipment is not lost. However, a character with a bounty on it may lose one piece of equipment when it falls. Lost consumables and equipment are destroyed; no other Member receives them. The amounts lost and conditions are shown in the game and in the Operating Policy.
 
 (4) Field combat, competition for hunting spots, bounties, field boss claims, and sieges are part of the game's rules. **The Company does not intervene in attacks made within the game's rules or their results (loss of experience or consumables, interrupted hunting, etc.), and does not reverse or compensate them.** Results caused by server errors or bugs are an exception.
 
