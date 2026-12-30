@@ -113,12 +113,14 @@ One of the 9 gear slots is chosen with equal odds. Rings have two slots, so a ri
 
 ## 3. Draws included in bundles
 
-Draws and chests in the bundles below are delivered by mail as tickets (Transformation Draw Tickets and Gear Draw Tickets). Each ticket gives one draw (up to 10 tickets at a time), with **the same odds** as sections 1 and 2. Draws made with tickets count toward Transformation Summon and Gear Chest mileage and pity exactly like draws paid with Diamonds.
+Draws and chests in the bundles below are given as tickets (Transformation Draw Tickets and Gear Draw Tickets). Weekly Packages go straight to your bag; other bundles arrive by mail. Each ticket gives one draw (up to 10 tickets at a time), with **the same odds** as sections 1 and 2. Draws made with tickets count toward Transformation Summon and Gear Chest mileage and pity exactly like draws paid with Diamonds.
 
 | Bundle | Contains | Count |
 |---|---|---|
 | Starter Package | Gear Chest | 1 |
 | New Transformation Package | Transformation Summon | 40 |
+| Weekly Mini Package | Gear Chest | 1 |
+| Weekly Summon Package | Transformation Summon | 20 |
 
 ## 4. Gear Enhancement
 
